@@ -1,0 +1,52 @@
+<worksheet xml:id="ws-rationals4">
+    <title>Rationals 4</title>
+<exercise>
+    <introduction>
+        <p>
+            Solve the following rational equations.
+        </p>
+    </introduction>
+    <task workspace="2.0in">
+        <statement>
+            <p>
+                <m>1+\frac{4}{x} = \frac{21}{x^2}</m>
+            </p>
+        </statement>
+    </task>
+    <task workspace="2.0in">
+        <statement>
+            <p>
+                <m>\frac{8}{2x+1} = \frac{3}{x}</m>
+            </p>
+        </statement>
+    </task>
+    <task workspace="2.0in">
+        <statement>
+            <p>
+                <m>\frac{3}{x+4}+\frac{7}{x+4} = \frac{8}{x^2-16}</m>
+            </p>
+        </statement>
+    </task>
+    <task workspace="2.0in">
+        <statement>
+            <p>
+                <m>\frac{1}{x+4} - \frac{2}{x-2}=1</m>
+            </p>
+        </statement>
+    </task>
+    <task workspace="2.0in">
+        <statement>
+            <p>
+                <m>\frac{x+8}{x^2-11x+28} = \frac{5}{x-7}+\frac{2}{x-4}</m>
+            </p>
+        </statement>
+    </task>
+    <task workspace="2.0in">
+        <statement>
+            <p>
+                <m>\frac{x}{x+7} = \frac{98}{x^2-49}+8</m>
+            </p>
+        </statement>
+    </task>
+</exercise>
+</worksheet>

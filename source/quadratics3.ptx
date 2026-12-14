@@ -1,0 +1,77 @@
+<worksheet xml:id="ws-quadratics3">
+    <title>Quadratics 3</title>
+    <page>
+        <exercise>
+            <p>
+                A farmer plans to fence off sections of a rectangular corral. The diagonal distance from one corner of the corral to the opposite corner is five yards longer
+                 than the width of the corral. The length of the corral is three times the width. Find the length of the diagonal of the corral. Round to the nearest tenth.
+            </p>
+            <image width="50%">
+        <shortdescription>a figure of the corral described above.</shortdescription>
+        <prefigure label="pf-97q1" xmlns="https://prefigure.org">
+            <diagram dimensions="(300,100)" margins="20">
+            <coordinates bbox="(0,0,30,10)">
+            <polygon points="((0,0),(30,0),(30,10),(0,10))" stroke="lightgreen" fill="lightgreen" closed="yes"/>
+            <polygon points="((0,0),(0,10),(30,0))" stroke="brown" thickness = "5" closed="yes"/>
+                <label anchor="(0,5)" alignment="west">
+            <m> w</m>
+                </label>
+                <label anchor="(15,0)" alignment="south">
+                <m> 3w </m>
+                </label>
+                <label anchor="(16,5)" alignment="north">
+                <m>w+5</m>
+                </label>
+                </coordinates>
+                </diagram>
+            </prefigure>
+            </image>
+        </exercise>
+    </page>
+    <page>
+        <exercise>
+            <p>
+              A bullet is fired straight up from a BB gun with initial velocity 1120 feet per second at an initial height of 8 feet. Use the formula <m>h=-16t^{2}+v_{0}t+8</m>
+                to determine how many seconds it will take for the bullet to hit the ground. (That is, when will <m>h = 0</m>?)
+            </p>
+        </exercise>
+    </page>
+    <page>
+        <exercise>
+        <introduction>
+            <p>
+               For the following quadratic equations, find the <m>y</m>-intercept, <m>x</m>-intercepts (if they exist) and the vertex. Then sketch a neat graph of the quadratic 
+               equation.
+            </p>
+        </introduction>
+        <task workspace="3.0in">
+            <statement>
+                <p>
+                    <m>y = -2x^2-6x-7</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="3.0in">
+            <statement>
+                <p>
+                    <m>y = x^2+10x+25</m>
+                </p>
+            </statement>
+        </task>
+        </exercise>
+        <task workspace="3.5in">
+            <statement>
+                <p>
+                    <m>y = -x^2+8x+19</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="3.5in">
+            <statement>
+                <p>
+                    <m>y = 9x^2+12x+4</m>
+                </p>
+            </statement>
+        </task>
+    </page>
+</worksheet>

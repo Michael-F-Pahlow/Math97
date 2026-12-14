@@ -18,9 +18,31 @@
   <xi:include href="./ws-2-7.ptx" />
   <subsection xml:id="subsec-Video-Examples-2">
     <title>Video Examples</title>
-    <p>
-      Coming Soon!
-    </p>
+    <figure>
+      <caption>Solving quadratic equations by factoring from Mathispower4u</caption>
+      <video youtube="zc2CpyRtjvY"/>
+    </figure>
+    <figure>
+      <caption>Solving quadratic equations using square roots from Mathispower4u</caption>
+      <video youtube="clC-aoijpcg"/>
+    </figure>
+    <figure>
+      <caption>Solving quadratic equations using the quadratic formula from The Organic Chemistry Tutor</caption>
+      <video youtube="IlNAJl36-10"/>
+    </figure>
+    <figure>
+      <caption>Completing the square from The Organic Chemistry Tutor</caption>
+      <video youtube="2MKigAgPZMQ"/>
+    </figure>
+    <figure>
+      <caption>Graphing quadratic functions from Professor Leonard (long video!)</caption>
+      <video youtube="VH4tzzBVbgA"/>
+    </figure>
   </subsection>
-
+<assemblage>
+  <title>Quadratics Takeaways</title>
+  <p>
+    blah blah blah
+    </p>
+</assemblage>
 </section>

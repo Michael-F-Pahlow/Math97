@@ -41,13 +41,15 @@
     </answer>
     <solution>
         <p>
-            Since there is a common denominator, add the like terms in the denominator. 
+            Since there is a common denominator, add the like terms in the numerator. 
         <md>
         \frac{8x-9}{7} + \frac{10x-8}{7} = \frac{8x+10x-9-8}{7} = \frac{18x-17}{7}
         </md>
         </p>
     </solution>
     </example>
+    </page>
+        <page>
     <p>
         Note that for subtracting, you need to distribute the minus sign through the numerator of the second fraction.
     </p>
@@ -102,6 +104,8 @@
         </p>
     </solution>
 </example>
+</page>
+<page>
 <example workspace="3.0in">
     <statement>
         <p>
@@ -130,7 +134,7 @@
 <p>
     So far, we have only seen fractions with common denominators. What if we start with rational expressions with different denominators? We need to start by finding
     a common denominator. Recall from adding and subtracting numerical fractions, you can find a common denominator by first factoring each denominator to see if there are
-    any common factors and then adding factors to each fraction until the denominators match.
+    any common factors and then including factors in each fraction until the denominators match.
 </p>
 <example workspace="2.0in">
     <statement>
@@ -161,7 +165,105 @@
 </page>
 <page>
     <p>
-        Once we have a common denominator, we can proceed with adding or subtracting...
+        Once we have a common denominator, we can proceed with adding or subtracting the rational expressions.
     </p>
+    <example workspace = "2.0in">
+        <statement>
+        <p>
+            Add
+            <md>
+                \frac{2}{x^2-x-12} + \frac{1}{x^2-16}
+            </md>
+        </p>
+        </statement>
+        <answer>
+            <p>
+                <md>
+                    \frac{3x+11}{{(x-4)(x+3)(x+4)}}
+                </md>
+            </p>
+        </answer>
+        <solution>
+            <p>
+                Start by factoring the denominators:
+                <md>
+                    \frac{2}{(x-4)(x+3)} + \frac{1}{(x-4)(x+4)}
+                </md>
+                The fractions already have an <m>(x-4)</m> in common. The first fraction needs a factor of <m>(x+4)</m> to match the second fraction and the second fraction needs
+                a factor of <m>(x+3)</m> to match the first fraction. To include these new factors in the denominator, we need to also include them in the respective numerators.
+                <md>
+                    \frac{2(x+4)}{(x-4)(x+3)(x+4)} + \frac{1(x+3)}{(x-4)(x+3)(x+4)}
+                </md>
+                Distribute and add the numerators
+                <md>
+                    \frac{2x+8+x+3}{(x-4)(x+3)(x+4)} = \frac{3x+11}{{(x-4)(x+3)(x+4)}}
+                </md>
+                Note that you do NOT need to multiply the denominator together.
+            </p>
+        </solution>
+    </example >
+    <example workspace = "2.0in">
+        <statement>
+        <p>
+            Subrtact
+            <md>
+                \frac{3x-1}{x^2-5x-6} - \frac{2}{x-6}
+            </md>
+        </p>
+        </statement>
+        <answer>
+            <p>
+                <md>
+                    \frac{x-3}{(x-6)(x+1)}
+                </md>
+            </p>
+        </answer>
+        <solution>
+            <p>
+                Start by factoring the denominators:
+                <md>
+                    \frac{3x-1}{(x-6)(x+1)} - \frac{2}{x-6}
+                </md>
+                The second fraction needs a factor of <m>(x+1)</m>.
+                <md>
+                \frac{3x-1}{(x-6)(x+1)} - \frac{2(x+1)}{(x-6)(x+1)}
+                </md>
+                Distribute and subtract
+                <md>
+                    \frac{3x-1-2x-2}{(x-6)(x+1)}= \frac{x-3}{(x-6)(x+1)}
+                </md>
+                Note that you do NOT need to multiply the denominator together.
+            </p>
+        </solution>
+    </example >
+</page>
+<page>
+    <paragraphs>
+        <title>Try it Now!</title>
+        <p>
+            Add or subtract the following expressions.
+        </p>
+        <p workspace="2.5in">
+            (a) <m>\frac{2x^2}{2x-1}+\frac{15x-8}{2x-1}</m>
+        </p>
+        <p workspace="2.5in">
+            (b) <m>\frac{9x^2}{3x-7}-\frac{49}{3x-7}</m>
+        </p>
+        <p workspace="2.5in">
+            (c) <m>\frac{20x}{5x-2}+\frac{5x+6}{2-5x}</m>
+        </p>
+        <p workspace="2.5in">
+            (d) <m>\frac{3x}{x-2}+\frac{1}{x+5}</m>
+        </p>
+        <p workspace="2.5in">
+            (e) <m>\frac{2x}{x^2+2x-8}+\frac{4}{x62+3x-10}</m>
+        </p>
+        <p workspace="2.5in">
+            (f) <m>\frac{6}{x+6}-\frac{12x}{x^2-36}</m>
+        </p>
+        <p workspace="2.5in">
+            (g) <m>\frac{x}{x+2}+\frac{5}{x-2}-\frac{10x}{x^2-4}</m>
+        </p>
+    </paragraphs>
 </page>
 </handout>

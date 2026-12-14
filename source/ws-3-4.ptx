@@ -16,7 +16,7 @@
     </ul>
 </objectives>
 <p>
-   A <term>complicated fraction </term>is a larger fraction made up of smaller fractions. (To code this I had to use nested fractions.)
+   A <term>complicated fraction </term> is a larger fraction made up of smaller fractions. (To code this I had to use nested fractions.)
    <md>
     \frac{\frac{2}{x+6}}{\frac{4}{x-6}-\frac{4}{x^2-36}}
    </md>

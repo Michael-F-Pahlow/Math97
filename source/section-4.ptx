@@ -13,6 +13,60 @@
   <xi:include href="./ws-4-5.ptx" />
   <subsection xml:id="subsec-rules-of-exponents">
     <title>Rules of Exponents</title>
+    <sidebyside>
+      <p>
+        <alert>Rule</alert>
+    <md>x^m\cdot x^n = x^{m+n} </md>
+    <md>
+      \frac{x^m}{x^n} = x^{m-n}
+    </md>
+    <md>
+      (x^m)^n = x^{m\cdot n}
+    </md>
+    <md>
+      (xy)^n=x^n\cdot y^n
+    </md>
+    <md>
+      \left(\frac{x}{y}\right)^n = \frac{x^n}{y^n}
+    </md>
+    <md>
+      x^0 = 1
+    </md>
+    <md>
+      x^{-n} = \frac{1}{x^n}
+    </md>
+    <md>
+      \sqrt[n]{x} = x^{1/n}
+    </md>
+    
+    </p>
+    <p>
+      <alert>Example</alert>
+    <md> x^2\cdot x^5 = x^{5+2} = x^7 </md>
+    <md>
+      \frac{x^8}{x^5} = x^{8-5} = x^3
+    </md>
+    <md>
+      (x^2)^3 = x^6
+    </md>
+    <md>
+      (xy)^4 = x^4 y^4
+    </md>
+    <md>
+      \left(\frac{x}{y}\right)^5 = \frac{x^5}{y^5}
+    </md>
+    <md>
+      \text{for all x-values except 0}
+    </md>
+    <md>
+      x^{-3} = \frac{1}{x^3}
+    </md>
+    <md>
+      \sqrt[6]{x} = x^{1/6}
+    </md>
+    
+    </p>
+    </sidebyside>
     
   </subsection>
   <subsection xml:id="subsec-Video-Examples-4">

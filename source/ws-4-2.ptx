@@ -1,3 +1,63 @@
-<worksheet>
+<handout>
 <title>Adding and Subtracting Radical Expressions</title>
-</worksheet>
+<page>
+    <objectives>
+    <introduction>
+        <p>
+            In this section we will see how to:
+        </p>
+    </introduction>
+    <ul>
+        <li>
+            <p>
+                Add radical expressions
+            </p>
+        </li>
+        <li>
+            <p>
+                Subtract radical expressions
+            </p>
+        </li>
+    </ul>
+    </objectives>
+    <p>
+        Adding or subtracting with radicals is adding or subtracting like terms. So <m>5\sqrt{2x} + 8\sqrt{2x} = 13\sqrt{2x}</m>, but <m>5\sqrt{2x} + 8\sqrt{y} </m> cannot be
+        added since, the radical parts are different amd we do not have like terms. Sometimes, you must simplify like we did in the last section to make like terms.
+    </p>
+</page>
+<page>
+    <paragraphs>
+        <title>Try it Now!</title>
+        <p workspace = "0.75in">
+          (a) <m>3\sqrt{5}+6\sqrt{5}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (b) <m>3\sqrt{2a}-4\sqrt{2a}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (c) <m>5\sqrt[4]{3ab}-3\sqrt[4]{3ab} -7\sqrt[4]{3ab} </m>
+        </p>
+        <p workspace = "0.75in">
+          (d) <m>\sqrt{11b}-5\sqrt{11b}+3\sqrt{11b}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (e) <m>3\sqrt{27}-\sqrt{75}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (f) <m>6\sqrt[[4]{5}-\frac{3}{2}\sqrt[4]{80}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (g) <m>\sqrt{72x^5}-\sqrt{50x^5}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (h) <m>3\sqrt{5}+6\sqrt{5}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (i) <m>9\sqrt[4]{80p^4}-6\sqrt[4]{405p^4}  </m>
+        </p>
+        <p workspace = "0.75in">
+          (j) <m>3\sqrt{128y^2}+4y\sqrt{162}-8\sqrt{98y^2}</m>
+          </p>
+    </paragraphs>
+</page>
+</handout>

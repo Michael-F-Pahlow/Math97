@@ -1,0 +1,80 @@
+<worksheet xml:id="ws-radicals1">
+    <title>Radicals 1</title>
+    <exercise>
+        <introduction>
+            <p>
+                Simplify the following square root expressions.
+            </p>
+        </introduction>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{49x^2}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{121m^{20}}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>-\sqrt{81x^{18}}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{196a^2b^2}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{36r^6s^{20}}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{48m^7n^5}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\frac{15+\sqrt{75}}{5}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{x^{10}/x^6}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{98y^{11}/2y^5}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.8in">
+            <statement>
+                <p>
+                    <m>\sqrt{25r^8/64r^2}</m>
+                </p>
+            </statement>
+        </task>
+    </exercise>
+</worksheet>

@@ -95,12 +95,24 @@
         </statement>
         <answer>
             <p>
-                
+                <m>x=\frac{133}{41}</m>
             </p>
         </answer>
         <solution>
             <p>
-                
+                Multiply by the LCD <m>56x</m> to clear the fractions.
+                <md>
+                \frac{2}{x}(56x)+\frac{1}{8}(56x) = \frac{6}{7}(56x) - \frac{3}{8x}(56x) \rightarrow 112 + 7x = 48x - 21
+                </md>
+                Combine like terms:
+                <md>
+                    133 = 41x
+                </md>
+                And divide to solve for <m>x</m>.
+                <md>
+                    x=\frac{133}{41}
+                </md>
+                Check the solution using your calculator.
             </p>
         </solution>
     </example>
@@ -114,12 +126,20 @@
         </statement>
         <answer>
             <p>
-                
+              <m>x=\frac{4}{3}</m>  
             </p>
         </answer>
         <solution>
             <p>
-                
+                Multiply by the LCD <m>(x-7)(7x-9)</m> or cross multiply.
+                <md>
+                    10(7x-9) = 6(x-7) \rightarrow 70x-90 = 6x-42
+                </md>
+                Combine like terms and solve
+                <md>
+                    64x = 48 \rightarrow x=\frac{4}{3}
+                </md>
+                Check using your calculator.
             </p>
         </solution>
     </example>
@@ -131,12 +151,24 @@
         </statement>
         <answer>
             <p>
-                
+               <m>x=-7,-2</m> 
             </p>
         </answer>
         <solution>
             <p>
-                
+                Multiply through by <m>x</m> creating a quadratic equation.
+                <md>
+                    4x^2+56=-36x
+                </md>
+                Add the <m>36x</m> to the left side of the equation.
+                <md>
+                    4x^2+36x+56=0
+                </md>
+                Factor out a GCF of 4 and then factor again.
+                <md>
+                    4(x^2+9x+14)=0 \rightarrow 4(x+7)(x+2)=0
+                </md>
+                So <m>x=-2</m> and <m>x=-7</m>. Check both solutions using your calculator
             </p>
         </solution>
     </example>
@@ -150,12 +182,20 @@
         </statement>
         <answer>
             <p>
-                
+                <m>x = -\frac{3}{2}, 9</m>
             </p>
         </answer>
         <solution>
             <p>
-                
+                Multiply through by <m>x</m> creating a quadratic equation.
+                <md>
+                    2x^2-15x=27
+                </md>
+                Subtract 27 to the left side of the equation and factor.
+                <md>
+                    2x^2-15x-27=0 \rightarrow (2x+3)(x-9)
+                </md>
+                So <m>x=9</m> and <m>x=-\frac{3}{2}</m>. Do not forget to check the solutions!
             </p>
         </solution>
     </example>
@@ -167,12 +207,20 @@
         </statement>
         <answer>
             <p>
-                
+            <m>x=-25</m>
             </p>
         </answer>
         <solution>
             <p>
-                
+                Multiply by the LCD <m>x^2-100 = (x-10)(x+10)</m> to clear the fractions
+                <md>
+                    9x - 6(x-10) = x+10
+                </md>
+                Distribute and combine like terms.
+                <md>
+                    2x = -50
+                </md>
+                So <m>x=-25</m>
             </p>
         </solution>
     </example>

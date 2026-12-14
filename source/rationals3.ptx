@@ -1,0 +1,38 @@
+<worksheet xml:id="ws-rationals3">
+    <title>Rationals 3</title>
+    <exercise>
+        <introduction>
+            <p>
+                Simplify the following expressions completely.
+            </p>
+        </introduction>
+        <task workspace="1.5in">
+            <statement>
+                <p>
+                    <md>\frac{\frac{8}{x^2+5x-14}}{\frac{12}{x+6}}</md>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.5in">
+            <statement>
+                <p>
+                    <md>\frac{x-\frac{2x}{x+3}}{\frac{1}{x+3}+\frac{1}{x-3}}</md>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.5in">
+            <statement>
+                <p>
+                    <md>\frac{\frac{2}{x+5}}{\frac{3}{x-5}+\frac{1}{x^2-25}}</md>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.5in">
+            <statement>
+                <p>
+                    <md>\frac{\frac{6}{x-4}-\frac{2}{x+7}}{\frac{2x}{x^2+3x-28}}</md>
+                </p>
+            </statement>
+        </task>
+    </exercise>
+    </worksheet>

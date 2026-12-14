@@ -1,0 +1,119 @@
+<worksheet xml:id="ws-factoring2">
+    <title>Factoring 2</title>
+    <page>
+        <exercise>
+            <introduction>
+            <p>
+                Factor the following trinomials completely.
+            </p>
+            </introduction>
+            <task workspace="0.6in">
+                <statement>
+                    <p>
+                        <m>12x^2+24x+12</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.6in">
+                <statement>
+                    <p>
+                        <m>11x^2+34x+3</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.6in">
+                <statement>
+                    <p>
+                        <m>5x^2-17x+6</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.6in">
+                <statement>
+                    <p>
+                        <m>4x^2+17x-15</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.6in">
+                <statement>
+                    <p>
+                        <m>30x^3+140x^2+80x</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.6in">
+                <statement>
+                    <p>
+                        <m>4x^2+15x+6</m>
+                    </p>
+                </statement>
+            </task>
+        </exercise>
+    </page>
+    <page>
+        <exercise>
+            <introduction>
+                <p>
+                    Factor the following special products.
+                </p>
+            </introduction>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>25x^2+25x+4</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>100x^2-20x+1</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>49x^2-81</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>4-49x^2</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>4x^2-100</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>36x^2+84x+49</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>25x^2-60xy+36y^2</m>
+                    </p>
+                </statement>
+            </task>
+            <task workspace="0.35in">
+                <statement>
+                    <p>
+                        <m>121x^2-144y^2</m>
+                    </p>
+                </statement>
+            </task>
+        </exercise>
+    </page>
+</worksheet>

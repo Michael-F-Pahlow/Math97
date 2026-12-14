@@ -15,8 +15,15 @@
   <xi:include href="./ws-3-6.ptx" />
   <subsection xml:id="subsec-Video-Examples-3">
     <title>Video Examples</title>
-    <p>
-      Coming Soon!
-    </p>
+    <figure>
+      <caption>Simplifying rational expressions from Nancy Pi</caption>
+      <video youtube="i7w_aRlVagU"/>
+    </figure>
   </subsection>
-</section>
+<assemblage>
+  <title>Rationals Takeaways</title>
+  <p>
+    blah blah blah
+    </p>
+</assemblage>
+  </section>

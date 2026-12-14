@@ -5,7 +5,7 @@
 <gi>
 <title>Complicated Fractions</title>
 <p>
-    A larger fraction made up of smaller fractions. Also called a complex rational expression
+    A larger fraction made up of smaller fractions. Also called a complex rational expression.
 </p>
 </gi>
 
@@ -59,6 +59,12 @@
 </p>
 </gi>
 <gi>
+<title>Inverses</title>
+<p>
+    Operations that cancel each other out like addition and subtraction; multiplication and division; and powers and roots.
+</p>
+</gi>
+<gi>
 <title>LCD</title>
 <p>
     The least common denominator from a group of rational expressions.
@@ -88,6 +94,12 @@
 </gi>
 
 <gi>
+<title>Radical</title>
+<p>
+    An expression written with a <m>\sqrt{\qquad}</m> symbol
+</p>
+</gi>
+<gi>
 <title>Rational Expression</title>
 <p>
     A rational expression is a ratio of polynomials.
@@ -114,6 +126,13 @@
 <title>Standard Form</title>
 <p>
     A quadratic equation written as <m>y=ax^2 + bx +c</m> or <m>ax^2 + bx  =c = 0</m>.
+</p>
+</gi>
+
+<gi>
+<title>Variation</title>
+<p>
+    A relationship of the form <m>y = kx^p</m> For direct variation, <m>p=1</m>. For indirect variation, <m>p=-1</m>.
 </p>
 </gi>
 

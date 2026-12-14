@@ -2,7 +2,7 @@
 
 <publication>
     <source>
-        <directories external="../assets" generated="../generated-assets"/>
+        <directories generated="../generated-assets"/>
     </source>
 
     <common>
@@ -15,7 +15,7 @@
 
       <html>
         <css theme="default-modern" palette ="greens"/>
-        <calculator model="geogbra-graphing"/>
+        <calculator model="geogebra-graphing"/>
         <knowl example="no" />
       </html>
 

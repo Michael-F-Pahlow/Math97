@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<section xml:id="resources" xmlns:xi="http://www.w3.org/2001/XInclude">
+<title>Additional Resources</title>
+<subsection xml:id="subsec-textbooks">
+        <title>Textbooks</title>
+        <p>
+            This course utilizes <em>Intermediate Algebra: 2e</em> by Lynn Marecek and Andrea Honeycutt Mathis. It can be read online for free and downloaded 
+            as a PDF for free from <url href="https://openstax.org/" visual="openstax.org"/>
+        </p>
+        <p>
+            Another excellent resource are <url href="https://tutorial.math.lamar.edu/" visual="Paul's Online Math Notes"/> by Paul Davies at Lamar University. These notes cover math from algebra to differential 
+            equations and are great if you need a quick review of a topic. I have been using them since I was in college! Thankfully, Professor Davies has been updating and improving his notes
+            since 2003.
+        </p>
+    </subsection>
+    <subsection xml:id="subsec-youtube-videos">
+        <title>YouTube Channels</title>
+        <p>
+            Here is a list of some YouTube channels with content featured in these notes plus other channels with lecture-length videos.
+        </p>
+        <p>
+        <dl>
+            <li>
+                <title>Organic Chemistry Tutor</title>
+                <p>
+                    The master of STEM videos! Check out their extensive <url href="MHeirBPOI6w&amp;list=PL0o_zxa4K1BUeF2o-MlNpbRiS-oE2Kn6J" visual ="algebra playlist"/>.
+                </p>
+            </li>
+            <li>
+                <title>Professor Leonard</title>
+                <p>
+                   Full length (90 to 150 minute) lecture videos from pre-algebra to differential equations plus statistics! Check out his <url href="0EnklHkVKXI&amp;list=PLC292123722B1B450"
+                   visual = "intermediate algebra playlist"/>.
+                   </p>
+            </li>
+           <li>
+                <title>Math is Power 4U</title>
+                <p>
+                  If you have ever watched a WAMAP question video, you have seen video on this <url href="https://www.youtube.com/@Mathispower4u" visual="channel"/>
+                </p>
+            </li>
+           </dl> 
+    </p>
+    </subsection>
+    <subsection xml:id="subsec-calculators">
+        <title>Calculators</title> 
+        <p>
+            These notes include a pop-up GeoGebra graphping calculator. If you click on the calculator icon on the top of each page, then a GeoGebra graphing calculator will pop-up 
+            in the lower right of the screen. You can find more about the free GeoGebra calculators at <url href="https://www.geogebra.org/"/>.
+        </p>
+        <p>
+            For a regular graphing calculator, you may use a TI-84 graphing calculator, the Desmos calculator or I recommend the Numworks calculator, which is available as 
+            a free iPhone or Android app! Or you can use the embedded emulator below.
+        </p>
+    
+    <figure>
+        <caption>The Numworks Calculator</caption>
+        <interactive xml:id="numworks" iframe ="https://www.numworks.com/simulator/embed/" width="368px" height="720px"/>
+    </figure> 
+</subsection>
+</section>

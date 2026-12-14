@@ -54,9 +54,22 @@
 
   <subsection xml:id="subsec-Video-Examples-1">
     <title>Video Examples</title>
-    <p>
-      Coming soon!
-    </p>
+    <figure>
+      <caption>Greatest Common Factor from the Organic Chemistry Tutor</caption>
+      <video youtube="ynefQgfxZBs"/>
+    </figure>
+    <figure>
+      <caption>Factoring by grouping from Mario's Math Tutoring</caption>
+      <video youtube="VYUhUeeD_Z0"/>
+    </figure>
+    <figure>
+      <caption>Factoring trinomials from Mario's Math Tutoring</caption>
+      <video youtube="cbuQH2CYETY"/>
+    </figure>
+    <figure>
+      <caption>Factoring special products from the Organic Chemistry Tutor</caption>
+      <video youtube="6QQJoDshUt8"/>
+    </figure>
   </subsection>
 <assemblage>
   <title>Factoring Takeaways</title>

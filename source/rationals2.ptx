@@ -1,0 +1,73 @@
+<worksheet xml:id="ws-rationals2">
+    <title>Rationals 2</title>
+            <exercise>
+            <introduction>
+                <p>
+                    Add or subtract the following rational expressions. Find a common denominator if necessary. Then simplify the result completely.
+                </p>
+            </introduction>
+        <task workspace="1.0in">
+            <statement>
+                <p>
+                    <m>\frac{x^2+10x}{x+2}+\frac{16}{x+2}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.0in">
+            <statement>
+                <p>
+                    <m>\frac{7x^2}{x^2-9}+\frac{21x}{x^2-9}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.0in">
+            <statement>
+                <p>
+                    <m>\frac{x^2}{x-9}-\frac{6x+27}{x-9}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.0in">
+            <statement>
+                <p>
+                    <m>\frac{5x^2+3x-9}{x^2+6x+8}-\frac{4x^2+9x+7}{x^2+6x+8}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.25in">
+            <statement>
+                <p>
+                    <m>\frac{8}{x-5}+\frac{6}{x-5}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.25in">
+            <statement>
+                <p>
+                    <m>\frac{2x}{x+3}+\frac{3}{x-1}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.25in">
+            <statement>
+                <p>
+                    <m>\frac{2x}{3x-3}+\frac{5x}{x^2+3x-4}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.25in">
+            <statement>
+                <p>
+                    <m>\frac{6}{x+6}+\frac{12x}{x^2-36}</m>
+                </p>
+            </statement>
+        </task>
+        <task workspace="1.25in">
+            <statement>
+                <p>
+                    <m>\frac{5x}{x-2}+\frac{9}{x}-\frac{2x+18}{x^2-2x}</m>
+                </p>
+            </statement>
+        </task>
+        </exercise>
+        </worksheet>
