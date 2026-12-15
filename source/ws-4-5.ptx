@@ -15,22 +15,179 @@
         </li>
         <li>
             <p>
-                Convert between radicals and exponents
-            </p>
-        </li>
-        <li>
-            <p>
                 Simplify with rational exponents
             </p>
         </li>
     </ul>
     </objectives>
+    <p>
+        We have covered all of the rules of exponents throughout the quarter. Here is a summary of those rules.
+    </p>
+    <paragraphs>
+    <sidebyside>
+      <p>
+        <alert>Rule</alert>
+    <md>x^m\cdot x^n = x^{m+n} </md>
+    <md>
+      \frac{x^m}{x^n} = x^{m-n}
+    </md>
+    <md>
+      (x^m)^n = x^{m\cdot n}
+    </md>
+    <md>
+      (xy)^n=x^n\cdot y^n
+    </md>
+    <md>
+      \left(\frac{x}{y}\right)^n = \frac{x^n}{y^n}
+    </md>
+    <md>
+      x^0 = 1
+    </md>
+    <md>
+      x^{-n} = \frac{1}{x^n}
+    </md>
+    <md>
+      \sqrt[n]{x} = x^{1/n}
+    </md>
+    
+    </p>
+    <p>
+      <alert>Example</alert>
+    <md> x^2\cdot x^5 = x^{5+2} = x^7 </md>
+    <md>
+      \frac{x^8}{x^5} = x^{8-5} = x^3
+    </md>
+    <md>
+      (x^2)^3 = x^6
+    </md>
+    <md>
+      (xy)^4 = x^4 y^4
+    </md>
+    <md>
+      \left(\frac{x}{y}\right)^5 = \frac{x^5}{y^5}
+    </md>
+    <md>
+      \text{for all x-values except 0}
+    </md>
+    <md>
+      x^{-3} = \frac{1}{x^3}
+    </md>
+    <md>
+      \sqrt[6]{x} = x^{1/6}
+    </md>
+    
+    </p>
+    </sidebyside>
+    </paragraphs>
+<p>
+    In a previous you may have seen these rules where only positive whole numbers were used for exponents. Now we can use any real number for an exponent. 
+</p>
+</page>
+<page>
+<example workspace="1.25in">
+    <statement>
+        <p>
+            Simplify <m>(x^{12})^{3/4}</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>x^9</m>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Multiply the exponents separated by a parentheses. <m>x^{12\cdot 3/4} =x^9</m>
+        </p>
+    </solution>
+</example>
+
+    <example workspace="1.25in">
+        <statement>
+            <p>
+                Simplify <m>x^{1/2}\cdot x^{3/4}</m>
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>x^{5/4}</m>
+            </p>
+        </answer>
+        <solution>
+            <p>
+                Add the exponents <m>x^{1/2+3/4} = x^{5/4} = x^{1.25}</m>
+            </p>
+        </solution>
+    </example>
+    <example workspace="1.25in">
+    <statement>
+        <p>
+            Simplify <m>(27x^{3/2})^{4/3}</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>81x^2</m>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Distribute the 4/3 exponent <m>27^{4/3}x^{3/2\cdot 4/3}</m>. The 1/3 exponent of 27 is also a cube root and the cube root of 27 is 3, so we can simplify the
+            exponents to <m>3^4 x^2 = 81x^2</m>.
+        </p>
+    </solution>
+</example>
+ <example workspace="1.25in">
+    <statement>
+        <p>
+            Simplify <m>\left(\frac{27x^{2/3}y^{-5/2}}{x^{-7/3}y^{1/2}}\right)^{1/3}</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>\frac{3x}{y^2}</m>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Simplify the exponents inside the parentheses first 
+            <md>
+                \left(27x^{2/3+7/3}y^{-1/2-5/2}\right)^{1/3} = \left(27x^3y^{-6})^{1/3}
+            </md>
+            Now distribute the 1/3 exponent (or take the cube root) to get <m>3xy^{-2}</m> or <m>\frac{3x}{y^2}</m>.
+        </p>
+    </solution>
+</example>
 </page>
 <page>
     <paragraphs>
         <title>Try it Now!</title>
         <p>
-            
+            Simplify the following expressions.
+        </p>
+        <p workspace="1.0in">
+          (a) <m>(x^15)^{3/5}</m>  
+        </p>
+        <p workspace="1.0in">
+          (b) <m>x^{2/3} \cdot x^{5/6}</m>  
+        </p>
+        <p workspace="1.0in">
+          (c) <m>(x^{1/3}y^{2/3})^{3/2}</m>  
+        </p>
+        <p workspace="1.0in">
+          (d) <m>(4x^{1/3}y^{1/2})^{3/2}</m>  
+        </p>
+        <p workspace="1.0in">
+          (e) <m>(9x^{2/5}y^{3/5})^{5/2}</m>  
+        </p>
+        <p workspace="1.0in">
+          (f) <m>\left(\frac{36x^{1/5}y^{-3/2}}{x^{-9/5}y^{1/2}}\right)^{1/2}</m>  
+        </p>
+        <p workspace="1.0in">
+          (g) <m>\frac{x^{5/3}\cdot x^{-1/3}}{x^{-2/3}}</m>  
+        </p>
+        <p workspace="1.0in">
+          (h) <m>\left(\frac{16x^{1/5}y^{3/2}}{81x^{9/5}y^{-1/2}}\right)^{1/4}</m>  
         </p>
     </paragraphs>
 </page>

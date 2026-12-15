@@ -54,6 +54,9 @@
 <page>
     <paragraphs>
         <title>Try it Now! (on your calculator)</title>
+        <p>
+            
+        </p>
         <p workspace = "0.25in">
         <m>\sqrt{144}</m>
         </p>
@@ -200,23 +203,23 @@
         <p>
             Simplify the following expressions.
         </p>
-        <p workspace="1.05in">
+        <p workspace="0.9in">
            (a) <m>\sqrt{121x^{20}}</m> 
         </p>
-        <p workspace="1.05in">
-           (a) <m>\sqrt[4]{x^8}</m> 
+        <p workspace="0.9in">
+           (b) <m>\sqrt[4]{x^8}</m> 
         </p>
-        <p workspace="1.05in">
-           (a) <m>-\sqrt{81x^{18}}</m> 
+        <p workspace="0.9in">
+           (c) <m>-\sqrt{81x^{18}}</m> 
         </p>
-        <p workspace="1.05in">
-           (a) <m>\sqrt[3]{-8x^9}</m> 
+        <p workspace="0.9in">
+           (d) <m>\sqrt[3]{-8x^9}</m> 
         </p>
-        <p workspace="1.05in">
-           (a) <m>\sqrt[7]{128x^{14}}</m> 
+        <p workspace="0.9in">
+           (e) <m>\sqrt[7]{128x^{14}}</m> 
         </p>
-        <p workspace="1.05in">
-           (a) <m>\sqrt[3]{27x^{40}y^{20}}</m> 
+        <p workspace="0.9in">
+           (f) <m>\sqrt[3]{27x^{40}y^{20}}</m> 
         </p>
     </paragraphs>
 </page>

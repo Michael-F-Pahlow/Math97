@@ -20,12 +20,168 @@
         </li>
     </ul>
     </objectives>
+    <p>
+        When we multiply or divide with radicals, we follow the distributive rule of exponents. The rule <m>(xy)^n = x^n y^n</m> can be translated into terms of radical expressions
+        as:
+        <md>\sqrt[n]{xy} = \sqrt[n]{x}\sqrt[n]{y}</md>. Similarly, when dividing:
+        <md>
+            \sqrt[n]{\frac{x}{y}} = \frac{\sqrt[n]{x}}{\sqrt[n]{y}}
+        </md>
+        In other words, when multiplying and dividing with radicals, you can move the multiplying and dividing into the radical, so long as the radicals have the same root power.
+    </p>
+    <example workspace="1.0in">
+        <statement>
+            <p>
+                Multiply: <m>(-2\sqrt{3})(3\sqrt{18})</m>
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <m>-18\sqrt{6}</m>
+            </p>
+        </answer>
+        <solution>
+            <p>
+                Multiply the numbers inside and outside the root separately: <m>-6\sqrt{54}</m>. This can be further simplified to <m>-18\sqrt{6}</m> since 54 can be factored 
+                into <m>6\cdot 9</m> and <m>\sqrt{9}=3</m>.
+            </p>
+        </solution>
+    </example>
+    <example workspace="1.0in"> 
+        <statement>
+            <p>
+                Divide <m>\frac{\sqrt{128}}{\sqrt{72}}</m>
+            </p>
+        </statement>
+        <answer>
+            <p>
+                <md>\frac{4}{3}
+                </md>
+            </p>
+        </answer>
+        <solution>
+            <p>
+                Move the division inside the radical. <md>\sqrt{\frac{128}{72}} = \sqrt{\frac{16}{9}} = \frac{4}{3}</md>
+            </p>
+        </solution>
+    </example>
+</page>
+<page>
+<example workspace="1.25in">
+    <statement>
+        <p>
+            Multiply <m>\sqrt{10}(5-4\sqrt{10})</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>5\sqrt{10}-40</m>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Distribute the <m>\sqrt{10}</m> to get <m>5\sqrt{10}-4\sqrt{10\cdot 10}</m> and simplify to <m>5\sqrt{10}-40</m>.
+        </p>
+    </solution>
+</example>
+<example workspace="1.25in">
+    <statement>
+        <p>
+            Multiply <m>(7+\sqrt{3})(9-\sqrt{3})</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <m>60+2\sqrt{3}</m>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Distribute to get <m>63-7\sqrt{3}+9\sqrt{3}-\sqrt{9}</m>. Combine like terms to get <m>60+2\sqrt{3}</m>.
+        </p>
+    </solution>
+</example>
+<example workspace="1.25in">
+    <statement>
+        <p>
+            Divide <m>\frac{\sqrt[3]{54x}}{\sqrt[3]{16x^4}}</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+            <md>\frac{3}{2x}</md>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Move the division inside the cube root to get
+            <md>
+               \sqrt[3]{\frac{54x}{16x^4}} = \sqrt{3}{\frac{27}{8x^3}}
+            </md>
+            Apply the cube root to get <md>\frac{3}{2x}</md>
+        </p>
+    </solution>
+</example>
+<example workspace="1.25in">
+    <statement>
+        <p>
+            Divide <m>\frac{\sqrt{56x^5y^4}}{\sqrt{2xy^3}}</m>
+        </p>
+    </statement>
+    <answer>
+        <p>
+        <m>2x^2\sqrt{7y}</m>
+        </p>
+    </answer>
+    <solution>
+        <p>
+            Move the division inside the square root to get
+            <md>
+               \sqrt{\frac{56x^5y^4}{2xy^3}} = \sqrt{28x^4y}
+            </md>
+            Simplify to pull a 2 and <m>x^2</m> out of the square root to get <m>2x^2\sqrt{7y}</m>
+        </p>
+    </solution>
+</example>
 </page>
 <page>
     <paragraphs>
         <title>Try it Now!</title>
         <p>
-            
+           Multiply or divide the following and simplify, if needed. 
+        </p>
+        <p workspace="1.0in">
+            (a) <m>(-4\sqrt{5})(5\sqrt{10})</m>
+        </p>
+        <p workspace="1.0in">
+            (b) <m>(-3\sqrt[4]{8})(-5\sqrt[4]{6})</m>
+        </p>
+        <p workspace="1.0in">
+            (c) <m>(5\sqrt[3]{3x^3})(3\sqrt[3]{18x^3})</m>
+        </p>
+        <p workspace="1.0in">
+            (d) <m>\sqrt{7}(5+2\sqrt{7})</m>
+        </p>
+        <p workspace="1.0in">
+            (e) <m>(9-3\sqrt{2})(6+4\sqrt{2})</m>
+        </p>
+        <p workspace="1.0in">
+            (f) <m>(2-5\sqrt{3})^2</m>
+        </p>
+        <p workspace="1.0in">
+            (g) <m>(12-5\sqrt{5})(12+5\sqrt{5})</m>
+        </p>
+        <p workspace="1.0in">
+            (h) <m>\frac{\sqrt[3]{81}}{\sqrt[3]{24}}</m>
+        </p>
+        <p workspace="1.0in">
+            (i) <m>\frac{\sqrt{200x^5}}{\sqrt{98x}}</m>
+        </p>
+        <p workspace="1.0in">
+            (j) <m>\frac{\sqrt{196x}}{\sqrt{484x^5}}</m>
+        </p>
+        <p workspace="1.0in">
+            (k) <m>\frac{\sqrt[3]{162x^{-3}y^6}}{\sqrt[3]{2x^3y^{-2}}}</m>
         </p>
     </paragraphs>
 </page>

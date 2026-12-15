@@ -3,7 +3,8 @@
   <title>Roots and Radicals</title>
   <introduction>
     <p>
-      The final type of expression that we will
+      The final type of expression/equation that we will study is a radical (or root) expression/equation. A radical is the inverse of power and we will see that there is 
+      a special connection between radicals and exponents.
     </p>
   </introduction>
   <xi:include href="./ws-4-1.ptx" />
@@ -11,68 +12,26 @@
   <xi:include href="./ws-4-3.ptx" />
   <xi:include href="./ws-4-4.ptx" />
   <xi:include href="./ws-4-5.ptx" />
-  <subsection xml:id="subsec-rules-of-exponents">
-    <title>Rules of Exponents</title>
-    <sidebyside>
-      <p>
-        <alert>Rule</alert>
-    <md>x^m\cdot x^n = x^{m+n} </md>
-    <md>
-      \frac{x^m}{x^n} = x^{m-n}
-    </md>
-    <md>
-      (x^m)^n = x^{m\cdot n}
-    </md>
-    <md>
-      (xy)^n=x^n\cdot y^n
-    </md>
-    <md>
-      \left(\frac{x}{y}\right)^n = \frac{x^n}{y^n}
-    </md>
-    <md>
-      x^0 = 1
-    </md>
-    <md>
-      x^{-n} = \frac{1}{x^n}
-    </md>
-    <md>
-      \sqrt[n]{x} = x^{1/n}
-    </md>
-    
-    </p>
-    <p>
-      <alert>Example</alert>
-    <md> x^2\cdot x^5 = x^{5+2} = x^7 </md>
-    <md>
-      \frac{x^8}{x^5} = x^{8-5} = x^3
-    </md>
-    <md>
-      (x^2)^3 = x^6
-    </md>
-    <md>
-      (xy)^4 = x^4 y^4
-    </md>
-    <md>
-      \left(\frac{x}{y}\right)^5 = \frac{x^5}{y^5}
-    </md>
-    <md>
-      \text{for all x-values except 0}
-    </md>
-    <md>
-      x^{-3} = \frac{1}{x^3}
-    </md>
-    <md>
-      \sqrt[6]{x} = x^{1/6}
-    </md>
-    
-    </p>
-    </sidebyside>
-    
-  </subsection>
   <subsection xml:id="subsec-Video-Examples-4">
     <title>Video Examples</title>
-    <p>
-      Coming Soon!
-    </p>
+    <figure>
+      <caption>Simplifying radical expressions with Nancy Pi</caption>
+      <video youtube="BPY7gmT32XE"/>
+    </figure>
+    <figure>
+      <caption>Estimating square roots with a calculator (TI-84)</caption>
+      <video youtube="-uWeo48eyBs"/>
+    </figure>
+    <figure>
+      <caption>Solving radical equations with the Organic Chemistry Tutor</caption>
+      <video youtube="0gicD4STzpg"/>
+    </figure>
   </subsection>
+<assemblage>
+  <title>Radical Takeaways</title>
+  <p>
+    We introduced two key ideas in this section that will be studied more in depth in pre-calculus: inverses and non-integer exponents. As you move on to study functions more
+    in-depth in pre-calculus and calculus, you will see things organized by functions and inverse functions. Furthermore, Math 141 (Pre-Calculus 1) focuses on functions with exponents. 
+    </p>
+</assemblage>
 </section>

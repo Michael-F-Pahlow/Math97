@@ -16,14 +16,43 @@
   <subsection xml:id="subsec-Video-Examples-3">
     <title>Video Examples</title>
     <figure>
-      <caption>Simplifying rational expressions from Nancy Pi</caption>
+      <caption>Simplifying rational expressions with Nancy Pi</caption>
       <video youtube="i7w_aRlVagU"/>
+    </figure>
+    <figure>
+      <caption>Multiplying rational expressions with the Organic Chemistry Tutor</caption>
+      <video youtube="RROSgr4oXjU"/>
+    </figure>
+    <figure>
+      <caption>Dividing rational expressions with the Organic Chemistry Tutor</caption>
+      <video youtube="rMVOdIDNjpA"/>
+    </figure>
+    <figure>
+      <caption>Adding and subtracting rational expressions with the Organic Chemistry Tutor (same denominators)</caption>
+      <video youtube="WWwG2uh4OUE"/>
+    </figure>
+    <figure>
+      <caption>Adding and subtracting rational expressions with the Organic Chemistry Tutor (different denominators)</caption>
+      <video youtube="1KGVwaUhR-s"/>
+    </figure>
+    <figure>
+      <caption>Simplifying complicated rational expressions with the Organic Chemistry Tutor</caption>
+      <video youtube="PpSyx-brMyg"/>
+    </figure>
+     <figure>
+      <caption>Solving rational equations with Mario's math tutoring</caption>
+      <video youtube="q7EBOc8uFXI"/>
+    </figure>
+    <figure>
+      <caption>Applications (variation) with Mathispower4u</caption>
+      <video youtube="q7EBOc8uFXI"/>
     </figure>
   </subsection>
 <assemblage>
   <title>Rationals Takeaways</title>
   <p>
-    blah blah blah
+    Rational functions are an extension of what you have learned earlier about fractions but with variables. Rational expressions are the first type of expression we have 
+    seen where we have to be careful about what numbers we can plug in for variables as we are limited by not allowing for the denominator to be zero.
     </p>
 </assemblage>
   </section>

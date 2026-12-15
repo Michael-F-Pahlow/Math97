@@ -24,10 +24,11 @@
         Adding or subtracting with radicals is adding or subtracting like terms. So <m>5\sqrt{2x} + 8\sqrt{2x} = 13\sqrt{2x}</m>, but <m>5\sqrt{2x} + 8\sqrt{y} </m> cannot be
         added since, the radical parts are different amd we do not have like terms. Sometimes, you must simplify like we did in the last section to make like terms.
     </p>
-</page>
-<page>
     <paragraphs>
         <title>Try it Now!</title>
+        <p>
+        Simplify the following by adding or subtracting.
+        </p>
         <p workspace = "0.75in">
           (a) <m>3\sqrt{5}+6\sqrt{5}  </m>
         </p>
